@@ -1,0 +1,33 @@
+# GitHub Actions workflow that rebuilds the activity graph every day.
+# To turn it on, move this file to .github/workflows/update-stats.yml
+
+name: Update activity graphs
+
+on:
+  schedule:
+    - cron: "20 2 * * *" # daily, 07:50 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rebuild activity SVGs
+        run: python3 scripts/update_stats.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- assets data; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity.svg assets/activity-mobile.svg data/contributions.json
+          git commit -m "Update activity graphs"
+          git push
