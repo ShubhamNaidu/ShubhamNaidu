@@ -6,7 +6,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shubham-naidu">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shubham-naidu-47a3881a4/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:shubhamnaidu9@gmail.com">shubhamnaidu9@gmail.com</a> &nbsp;·&nbsp;
   <a href="https://github.com/ShubhamN123">Work GitHub</a> &nbsp;·&nbsp;
   Pune, India
@@ -234,13 +234,13 @@ Also on my work account: [WebEngageSPM](https://github.com/ShubhamN123/WebEngage
 
 <br>
 
-<a href="https://www.linkedin.com/in/shubham-naidu"><picture>
+<a href="https://www.linkedin.com/in/shubham-naidu-47a3881a4/"><picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ShubhamNaidu/ShubhamNaidu/main/assets/contact-mobile.svg" />
   <img src="assets/contact.svg" width="100%" alt="Hiring an iOS engineer? Let's talk. Shubham Naidu, Pune, India. iOS SDKs, push and in-app messaging, developer tools and AI agents." />
 </picture></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shubham-naidu"><img src="https://img.shields.io/badge/LinkedIn-shubham--naidu-161E36?style=for-the-badge&logo=linkedin&logoColor=3DE0FF&labelColor=0B1020" alt="LinkedIn: shubham-naidu" /></a>
+  <a href="https://www.linkedin.com/in/shubham-naidu-47a3881a4/"><img src="https://img.shields.io/badge/LinkedIn-shubham--naidu-161E36?style=for-the-badge&logo=linkedin&logoColor=3DE0FF&labelColor=0B1020" alt="LinkedIn: shubham-naidu" /></a>
   <a href="mailto:shubhamnaidu9@gmail.com"><img src="https://img.shields.io/badge/Email-shubhamnaidu9%40gmail.com-161E36?style=for-the-badge&logo=gmail&logoColor=C7F000&labelColor=0B1020" alt="Email: shubhamnaidu9@gmail.com" /></a>
   <a href="https://github.com/ShubhamN123"><img src="https://img.shields.io/badge/Work_GitHub-ShubhamN123-161E36?style=for-the-badge&logo=github&logoColor=EEF2FF&labelColor=0B1020" alt="Work GitHub: ShubhamN123" /></a>
 </p>
